@@ -2430,3 +2430,316 @@ transform:translateY(-12px);
 /*==========================================
             END OF CSS
 ==========================================*/
+
+
+
+/* ==========================================
+   MOBILE FIX (ADD AT THE END OF CSS)
+========================================== */
+
+@media only screen and (max-width:768px){
+
+html,body{
+width:100%;
+overflow-x:hidden;
+overflow-y:auto;
+}
+
+/* Book */
+
+.book{
+width:100%;
+height:100vh;
+border-radius:0;
+box-shadow:none;
+}
+
+/* Pages */
+
+.page{
+overflow-y:auto;
+}
+
+.page-content,
+.magazine,
+.polaroid,
+.letter-page,
+.heart-page,
+.scrapbook-page,
+.glass-card,
+.final-page{
+
+display:flex;
+flex-direction:column !important;
+
+width:100%;
+height:auto;
+
+}
+
+/* Left & Right */
+
+.photo-side,
+.text-side,
+.scrap-left,
+.scrap-right,
+.letter-box,
+.letter-photo,
+.final-photo,
+.final-message{
+
+width:100% !important;
+
+}
+
+/* Images */
+
+img{
+
+max-width:100%;
+
+height:auto;
+
+}
+
+.photo-side img,
+.scrap-photo,
+.letter-photo img,
+.polaroid-card img,
+.final-photo img,
+.gallery-card img{
+
+height:320px;
+object-fit:cover;
+
+}
+
+/* Timeline */
+
+.timeline::before{
+
+display:none;
+
+}
+
+.timeline-item{
+
+display:block;
+
+}
+
+.timeline-item .content{
+
+margin-left:0;
+
+}
+
+/* Gallery */
+
+.gallery-grid{
+
+grid-template-columns:1fr;
+
+}
+
+/* Buttons */
+
+.buttons{
+
+display:flex;
+
+flex-direction:column;
+
+gap:12px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+/* Text */
+
+.text-side{
+
+padding:20px;
+
+}
+
+.text-side h1{
+
+font-size:32px;
+
+}
+
+.text-side h2{
+
+font-size:28px;
+
+}
+
+.text-side h3{
+
+font-size:22px;
+
+}
+
+.text-side p{
+
+font-size:17px;
+
+line-height:1.8;
+
+}
+
+/* Cover */
+
+.cover-content{
+
+width:95%;
+
+padding:20px;
+
+}
+
+.cover-content h1{
+
+font-size:55px;
+
+}
+
+.cover-content h2{
+
+font-size:28px;
+
+}
+
+.cover-content p{
+
+font-size:18px;
+
+}
+
+/* Music */
+
+#musicBtn{
+
+top:15px;
+right:15px;
+
+width:50px;
+height:50px;
+
+}
+
+/* Progress */
+
+#progress{
+
+bottom:10px;
+
+font-size:14px;
+
+padding:10px 20px;
+
+}
+
+}
+
+
+/* ==========================================
+   EXTRA SMALL PHONE
+========================================== */
+
+@media only screen and (max-width:480px){
+
+.cover-content h1{
+
+font-size:42px;
+
+}
+
+.cover-content h2{
+
+font-size:22px;
+
+}
+
+.cover-content p{
+
+font-size:16px;
+
+}
+
+.text-side{
+
+padding:15px;
+
+}
+
+.text-side h1{
+
+font-size:25px;
+
+}
+
+.text-side h2{
+
+font-size:22px;
+
+}
+
+.text-side h3{
+
+font-size:18px;
+
+}
+
+.text-side p{
+
+font-size:15px;
+
+}
+
+.photo-side img,
+.scrap-photo,
+.letter-photo img,
+.polaroid-card img,
+.final-photo img,
+.gallery-card img{
+
+height:220px;
+
+}
+
+.timeline-item img{
+
+height:180px;
+
+}
+
+button{
+
+padding:12px;
+
+font-size:15px;
+
+}
+
+#musicBtn{
+
+width:45px;
+height:45px;
+
+font-size:18px;
+
+}
+
+#progress{
+
+font-size:12px;
+
+}
+}
